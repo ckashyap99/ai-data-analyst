@@ -1,0 +1,32 @@
+# Python environment
+ai-data-analyst_env/
+
+# Environment variables (API keys)
+.env
+
+# Conda trash files
+*.conda_trash
+Scripts/
+
+# Data files
+Data/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Vite / Node
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
