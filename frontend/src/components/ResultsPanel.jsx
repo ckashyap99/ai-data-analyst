@@ -160,6 +160,17 @@ export default function ResultsPanel({ messages }) {
             </div>
           )}
 
+          {/* Matplotlib image result */}
+          {msg.result?.type === "matplotlib" && (
+            <div className="rounded-xl overflow-hidden">
+              <img
+                src={`data:image/png;base64,${msg.result.data}`}
+                alt="matplotlib chart"
+                className="w-full rounded-xl"
+              />
+            </div>
+          )}
+
           {/* String result */}
           {msg.result?.type === "string" && (
             <div className="text-sm text-gray-300 bg-gray-800 rounded-lg p-3">
